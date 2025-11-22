@@ -1,0 +1,57 @@
+name: siren_monitor
+description: Monitoramento de produção Diponto.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  # Comunicação
+  mqtt_client: ^10.0.1
+  provider: ^6.0.5
+  shared_preferences: ^2.2.2
+  file_picker: ^8.3.3
+  # Visual
+  intl: ^0.18.1
+  cupertino_icons: ^1.0.2
+  fl_chart: ^0.66.0
+  percent_indicator: ^4.2.3
+  
+  # Funcionalidades do Sistema
+  wakelock_plus: ^1.1.0
+  package_info_plus: ^8.0.0
+  flutter_local_notifications: ^17.0.0
+  
+  # Arquivos e Compartilhamento
+  share_plus: ^12.0.1
+  path_provider: ^2.1.2
+  
+  # Relatórios
+  pdf: ^3.10.4
+  printing: ^5.13.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+# Configuração do Ícone
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  windows:
+    generate: true
+    image_path: "assets/icon.png"
+    icon_size: 48
+  image_path: "assets/icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#121212"
+  adaptive_icon_foreground: "assets/icon.png"
